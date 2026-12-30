@@ -145,7 +145,7 @@ First step with **trousseau** is to create a data store.
 To do so, you will need to decide the kind of encryption you wish to use:
 
 - OpenPGP asymmetric encryption: accessing the data store will be restricted to the recipients (gpg) its been encrypted for. This is probably the best choice if you intend to share the data store with multiple servers or gpg capable devices. It can also be a good choice if you inted to share the data store with a team or selected people.
-- AES256 symmetric encryption: the data store will be encrypted using a passphrase you will provide. This is probably the best choice if you intend to store sensitive personal informations (passwords, bank details, bitcoins...) and sync it accross devices.
+- AES256 symmetric encryption: the data store will be encrypted using a passphrase you will provide. This is probably the best choice if you intend to store sensitive personal informations (passwords, bank details, bitcoins...) and sync it across devices.
 
 Then, you can proceed and create a data store with the `create` command.
 As a default:
@@ -336,7 +336,7 @@ easy as: do re mi
 
 #### Gist example
 
-To use the gist remote storage support, you will need to generate a Github [personal access token](https://github.com/settings/applications#personal-access-tokens).
+To use the gist remote storage support, you will need to generate a GitHub [personal access token](https://github.com/settings/applications#personal-access-tokens).
 Once you've generated one, use it as the dsn _password_ field as in the following example:
 
 ```bash
